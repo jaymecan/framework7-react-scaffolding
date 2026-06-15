@@ -1,0 +1,18 @@
+{
+  "cwd": "C:\\Users\\Administrator\\Desktop\\framework7-react-scaffolding",
+  "type": [
+    "pwa"
+  ],
+  "name": "framework7-react-scaffolding",
+  "framework": "react",
+  "template": "tabs",
+  "bundler": "vite",
+  "cssPreProcessor": false,
+  "theming": {
+    "customColor": false,
+    "color": "#007aff",
+    "darkMode": true,
+    "iconFonts": true
+  },
+  "customBuild": false
+}
